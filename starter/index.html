@@ -21,6 +21,7 @@
         </ul>
       </nav>
       <div class="shop-tools">
+        <!--Tìm kiếm dùng phương thức GET vì đây là thao tác truy vấn (chỉ đọc dữ liệu, idempotent), kết quả tìm kiếm có thể lưu bookmark, chia sẻ URL và lưu vào lịch sử duyệt web; POST chỉ dùng khi thay đổi dữ liêu trên server-->
         <form action="/tim-kiem" class="search-form" method="get">
           <label for="tu-khoa">Tìm</label>
           <input type="text" id="tu-khoa" placeholder="Ô gấp, áo mưa" name="tu_khoa" required>
